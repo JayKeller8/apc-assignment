@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Supporters Campaigning at an APC Rally">
+  <defs>
+    <linearGradient id="rallySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Daylight rally sky -->
+  <rect width="600" height="360" fill="url(#rallySky)" />
+
+  <!-- Stadium / stage canopy in background -->
+  <rect x="40" y="120" width="520" height="90" rx="8" fill="#1e3a8a" opacity="0.18" />
+  <rect x="145" y="100" width="310" height="44" rx="6" fill="#008751" />
+  <rect x="145" y="138" width="310" height="10" fill="#d92323" />
+  <text x="300" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" letter-spacing="2" fill="#ffffff">CHANGE • RENEWED HOPE</text>
+
+  <!-- Podium & speaker -->
+  <rect x="270" y="175" width="60" height="58" rx="4" fill="#1f2937" />
+  <circle cx="300" cy="155" r="14" fill="#6b3e26" />
+  <path d="M278,175 Q300,165 322,175 L322,190 L278,190 Z" fill="#ffffff" />
+
+  <!-- Ground / Rally Crowd Base -->
+  <rect x="0" y="230" width="600" height="130" fill="#1f2937" opacity="0.08" />
+
+  <!-- Back row crowd silhouettes in party colors -->
+  <g>
+    <circle cx="55" cy="222" r="15" fill="#7c4a2d" />
+    <rect x="35" y="238" width="40" height="65" rx="10" fill="#008751" />
+
+    <circle cx="115" cy="218" r="15" fill="#5c3317" />
+    <rect x="95" y="234" width="40" height="68" rx="10" fill="#5bc2e7" />
+
+    <circle cx="178" cy="224" r="15" fill="#8d5524" />
+    <rect x="158" y="240" width="40" height="65" rx="10" fill="#ffffff" stroke="#d1d5db" />
+
+    <circle cx="242" cy="220" r="15" fill="#6b3e26" />
+    <rect x="222" y="236" width="40" height="68" rx="10" fill="#d92323" />
+
+    <circle cx="358" cy="220" r="15" fill="#5c3317" />
+    <rect x="338" y="236" width="40" height="68" rx="10" fill="#008751" />
+
+    <circle cx="422" cy="224" r="15" fill="#7c4a2d" />
+    <rect x="402" y="240" width="40" height="65" rx="10" fill="#5bc2e7" />
+
+    <circle cx="485" cy="218" r="15" fill="#8d5524" />
+    <rect x="465" y="234" width="40" height="68" rx="10" fill="#d92323" />
+
+    <circle cx="545" cy="222" r="15" fill="#6b3e26" />
+    <rect x="525" y="238" width="40" height="65" rx="10" fill="#ffffff" stroke="#d1d5db" />
+  </g>
+
+  <!-- Raised flags and brooms held by supporters -->
+  <!-- Left waving flag -->
+  <line x1="85" y1="245" x2="85" y2="125" stroke="#374151" stroke-width="3" />
+  <rect x="87" y="127" width="16" height="32" fill="#008751" />
+  <rect x="103" y="127" width="16" height="32" fill="#ffffff" />
+  <rect x="119" y="127" width="16" height="32" fill="#5bc2e7" />
+  <rect x="87" y="159" width="48" height="8" fill="#d92323" />
+
+  <!-- Raised broom 1 -->
+  <line x1="205" y1="248" x2="205" y2="178" stroke="#7c4a1d" stroke-width="4" />
+  <path d="M205,178 L188,136 L222,136 Z" fill="#c98a3e" stroke="#6b3e14" stroke-width="1.5" />
+
+  <!-- Raised broom 2 -->
+  <line x1="392" y1="248" x2="392" y2="175" stroke="#7c4a1d" stroke-width="4" />
+  <path d="M392,175 L375,133 L409,133 Z" fill="#c98a3e" stroke="#6b3e14" stroke-width="1.5" />
+
+  <!-- Right waving flag -->
+  <line x1="512" y1="245" x2="512" y2="125" stroke="#374151" stroke-width="3" />
+  <rect x="462" y="127" width="16" height="32" fill="#008751" />
+  <rect x="478" y="127" width="16" height="32" fill="#ffffff" />
+  <rect x="494" y="127" width="16" height="32" fill="#5bc2e7" />
+  <rect x="462" y="159" width="48" height="8" fill="#d92323" />
+
+  <!-- Foreground cheerful supporters -->
+  <g>
+    <circle cx="145" cy="260" r="18" fill="#5c3317" />
+    <path d="M115,326 L120,280 Q145,274 170,280 L175,326 Z" fill="#008751" />
+    <!-- Raised cheering arm -->
+    <path d="M120,286 L95,244" stroke="#5c3317" stroke-width="8" stroke-linecap="round" />
+
+    <circle cx="265" cy="256" r="18" fill="#7c4a2d" />
+    <path d="M233,326 L238,276 Q265,270 292,276 L297,326 Z" fill="#5bc2e7" />
+    <path d="M238,282 L212,244" stroke="#7c4a2d" stroke-width="8" stroke-linecap="round" />
+
+    <circle cx="340" cy="258" r="18" fill="#6b3e26" />
+    <path d="M310,326 L315,278 Q340,272 365,278 L370,326 Z" fill="#ffffff" stroke="#d1d5db" />
+    <path d="M365,284 L388,244" stroke="#6b3e26" stroke-width="8" stroke-linecap="round" />
+
+    <circle cx="455" cy="260" r="18" fill="#8d5524" />
+    <path d="M425,326 L430,280 Q455,274 480,280 L485,326 Z" fill="#d92323" />
+    <path d="M480,286 L505,244" stroke="#8d5524" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- Caption banner -->
+  <rect x="0" y="324" width="600" height="36" fill="#111827" opacity="0.82" />
+  <text x="300" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Supporters Campaigning Together at a Party Rally</text>
+</svg>

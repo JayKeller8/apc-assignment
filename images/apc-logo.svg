@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 450" width="350" height="450" role="img" aria-label="All Progressives Congress (APC) Logo">
+  <!-- Clean white background card -->
+  <rect width="350" height="450" rx="12" fill="#ffffff" stroke="#d9e2ec" stroke-width="2" />
+
+  <!-- Upper tricolor vertical bands: Green, White, Light Blue -->
+  <rect x="35" y="30" width="93" height="250" fill="#008751" />
+  <rect x="128" y="30" width="94" height="250" fill="#ffffff" />
+  <rect x="222" y="30" width="93" height="250" fill="#5bc2e7" />
+
+  <!-- Red base band across the emblem -->
+  <rect x="35" y="280" width="280" height="45" fill="#d92323" />
+
+  <!-- Subtle border around the emblem box -->
+  <rect x="35" y="30" width="280" height="295" fill="none" stroke="#1f2933" stroke-width="2" />
+
+  <!-- Traditional Nigerian Broom Symbol in the white center panel -->
+  <g transform="translate(175, 155)">
+    <!-- Handle / Bound top grip -->
+    <rect x="-12" y="-105" width="24" height="45" rx="6" fill="#7c4a1d" stroke="#4a2b0f" stroke-width="2" />
+    <!-- Binding bands -->
+    <rect x="-14" y="-65" width="28" height="8" rx="2" fill="#2d1a08" />
+    <rect x="-15" y="-52" width="30" height="8" rx="2" fill="#2d1a08" />
+
+    <!-- Fanning broom bristles -->
+    <path d="M-12,-44 L-44,95 L44,95 L12,-44 Z" fill="#c98a3e" stroke="#6b3e14" stroke-width="2" />
+    <!-- Individual bristle lines for detail -->
+    <line x1="-8" y1="-44" x2="-32" y2="95" stroke="#7c4a1d" stroke-width="2" />
+    <line x1="-4" y1="-44" x2="-18" y2="95" stroke="#7c4a1d" stroke-width="2" />
+    <line x1="0" y1="-44" x2="0" y2="95" stroke="#7c4a1d" stroke-width="2" />
+    <line x1="4" y1="-44" x2="18" y2="95" stroke="#7c4a1d" stroke-width="2" />
+    <line x1="8" y1="-44" x2="32" y2="95" stroke="#7c4a1d" stroke-width="2" />
+  </g>
+
+  <!-- Bold APC text -->
+  <text x="175" y="388" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" letter-spacing="6" fill="#111827">APC</text>
+  <text x="175" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" letter-spacing="1.5" fill="#374151">ALL PROGRESSIVES CONGRESS</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Nigerian and APC Flags Waving Together">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87ceeb" />
+      <stop offset="100%" stop-color="#e0f4ff" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="600" height="360" fill="url(#sky)" />
+  <!-- Soft sun & clouds -->
+  <circle cx="515" cy="65" r="34" fill="#fde68a" opacity="0.85" />
+  <ellipse cx="120" cy="65" rx="55" ry="20" fill="#ffffff" opacity="0.8" />
+  <ellipse cx="155" cy="58" rx="40" ry="18" fill="#ffffff" opacity="0.85" />
+  <ellipse cx="380" cy="85" rx="48" ry="16" fill="#ffffff" opacity="0.7" />
+
+  <!-- Ground horizon -->
+  <rect x="0" y="305" width="600" height="55" fill="#1b5e20" opacity="0.18" />
+
+  <!-- Left Flagpole: Nigerian National Flag (Green-White-Green) -->
+  <rect x="110" y="60" width="8" height="275" rx="3" fill="#4b5563" />
+  <circle cx="114" cy="56" r="7" fill="#d97706" />
+
+  <!-- Waving Nigerian Flag -->
+  <g transform="translate(118, 66)">
+    <!-- Green Left -->
+    <path d="M0,0 Q35,-12 70,0 L70,115 Q35,103 0,115 Z" fill="#008751" />
+    <!-- White Middle -->
+    <path d="M70,0 Q105,12 140,0 L140,115 Q105,127 70,115 Z" fill="#ffffff" />
+    <!-- Green Right -->
+    <path d="M140,0 Q175,-10 210,4 L210,119 Q175,105 140,115 Z" fill="#008751" />
+    <path d="M0,0 Q35,-12 70,0 Q105,12 140,0 Q175,-10 210,4 L210,119 Q175,105 140,115 Q105,127 70,115 Q35,103 0,115 Z" fill="none" stroke="#1f2937" stroke-width="1.5" opacity="0.35" />
+  </g>
+
+  <!-- Right Flagpole: APC Party Flag -->
+  <rect x="355" y="75" width="8" height="260" rx="3" fill="#4b5563" />
+  <circle cx="359" cy="71" r="7" fill="#d97706" />
+
+  <!-- Waving APC Flag (Green, White with Broom, Light Blue + Red Base) -->
+  <g transform="translate(363, 82)">
+    <!-- Green band -->
+    <path d="M0,0 Q33,-10 66,0 L66,95 Q33,85 0,95 Z" fill="#008751" />
+    <!-- White band -->
+    <path d="M66,0 Q99,10 132,0 L132,95 Q99,105 66,95 Z" fill="#ffffff" />
+    <!-- Light Blue band -->
+    <path d="M132,0 Q165,-10 198,3 L198,98 Q165,85 132,95 Z" fill="#5bc2e7" />
+    <!-- Red bottom stripe -->
+    <path d="M0,95 Q33,85 66,95 Q99,105 132,95 Q165,85 198,98 L198,120 Q165,107 132,117 Q99,127 66,117 Q33,107 0,117 Z" fill="#d92323" />
+    <!-- Mini Broom in white band -->
+    <rect x="96" y="16" width="6" height="18" rx="2" fill="#7c4a1d" />
+    <path d="M95,34 L82,82 L116,82 L103,34 Z" fill="#c98a3e" stroke="#6b3e14" stroke-width="1.2" />
+    <!-- Flag outline -->
+    <path d="M0,0 Q33,-10 66,0 Q99,10 132,0 Q165,-10 198,3 L198,120 Q165,107 132,117 Q99,127 66,117 Q33,107 0,117 Z" fill="none" stroke="#1f2937" stroke-width="1.5" opacity="0.35" />
+  </g>
+
+  <!-- Caption banner -->
+  <rect x="0" y="324" width="600" height="36" fill="#111827" opacity="0.82" />
+  <text x="300" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Nigerian National Flag &amp; APC Party Colors</text>
+</svg>
